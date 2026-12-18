@@ -1,0 +1,10 @@
+/build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.dSYM/
+*.app/
+*.o
+*.zip
+.env
+.env.*

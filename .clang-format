@@ -1,0 +1,10 @@
+BasedOnStyle: LLVM
+Language: ObjC
+IndentWidth: 4
+ColumnLimit: 105
+ObjCBlockIndentWidth: 4
+ObjCSpaceAfterProperty: true
+PointerAlignment: Right
+AllowShortFunctionsOnASingleLine: InlineOnly
+SeparateDefinitionBlocks: Always
+SortIncludes: Never
